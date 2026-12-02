@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineTune | Discover Your Next Favourite</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- NAVIGATION BAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        Cine<span>Tune</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#songs">Songs</a>
+        <a href="#mood">Mood</a>
+    </div>
+
+    <!-- SEARCH BAR -->
+    <div class="movie-search navbar-search">
+        <input
+            type="text"
+            id="movieSearch"
+            placeholder="Search movies or songs..."
+        >
+        <button id="searchBtn">⌕</button>
+    </div>
+
+    <button class="profile-btn">Explore</button>
+
+</nav>
+
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">YOUR PERSONAL ENTERTAINMENT SPACE</p>
+
+            <h1>
+                Find your next
+                <span>favourite.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover movies and music that match your taste,
+                mood and personality.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#movies" class="primary-btn">
+                    Explore Movies
+                </a>
+
+                <a href="#songs" class="secondary-btn">
+                    Explore Music
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOVIE SECTION -->
+    <section class="content-section" id="movies">
+
+
+       
+
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">CINEMA COLLECTION</p>
+                <h2>Movies for your mood</h2>
+            </div>
+
+            <a href="#movies" class="view-all">View all →</a>
+
+        </div>
+
+
+        <div class="card-container">
+
+            <div class="movie-card">
+                <img src="https://placehold.co/300x420/25133c/ffffff?text=Movie+One"
+                     alt="Movie One">
+
+                <div class="card-info">
+                    <h3>Movie One</h3>
+                    <p>Romance · Drama</p>
+                    <span>★ 8.5</span>
+                </div>
+            </div>
+
+
+            <div class="movie-card">
+                <img src="https://placehold.co/300x420/30154b/ffffff?text=Movie+Two"
+                     alt="Movie Two">
+
+                <div class="card-info">
+                    <h3>Movie Two</h3>
+                    <p>Action · Thriller</p>
+                    <span>★ 8.2</span>
+                </div>
+            </div>
+
+
+            <div class="movie-card">
+                <img src="https://placehold.co/300x420/421c52/ffffff?text=Movie+Three"
+                     alt="Movie Three">
+
+                <div class="card-info">
+                    <h3>Movie Three</h3>
+                    <p>Comedy · Romance</p>
+                    <span>★ 9.0</span>
+                </div>
+            </div>
+
+
+            <div class="movie-card">
+                <img src="https://placehold.co/300x420/211b45/ffffff?text=Movie+Four"
+                     alt="Movie Four">
+
+                <div class="card-info">
+                    <h3>Movie Four</h3>
+                    <p>Fantasy · Adventure</p>
+                    <span>★ 8.7</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOOD SECTION -->
+    <section class="mood-section" id="mood">
+
+        <p class="section-label">LET YOUR MOOD DECIDE</p>
+
+        <h2>What are you feeling today?</h2>
+
+        <div class="mood-container">
+
+            <button class="mood-btn" data-mood="Happy">
+                😊 Happy
+            </button>
+
+            <button class="mood-btn" data-mood="Sad">
+                🌧️ Sad
+            </button>
+
+            <button class="mood-btn" data-mood="Romantic">
+                💗 Romantic
+            </button>
+
+            <button class="mood-btn" data-mood="Relaxed">
+                🌙 Relaxed
+            </button>
+
+            <button class="mood-btn" data-mood="Energetic">
+                ⚡ Energetic
+            </button>
+
+        </div>
+
+        <p id="mood-message">
+            Select your mood to explore something special.
+        </p>
+
+    </section>
+
+
+    <!-- SONG SECTION -->
+    <section class="content-section" id="songs">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">MUSIC COLLECTION</p>
+                <h2>Songs you'll love</h2>
+            </div>
+
+            <a href="#songs" class="view-all">View all →</a>
+
+        </div>
+
+
+        <div class="song-container">
+
+            <div class="song-card">
+                <img src="https://placehold.co/150x150/30154b/ffffff?text=Song+1"
+                     alt="Song One">
+
+                <div>
+                    <h3>Song One</h3>
+                    <p>Pop · English</p>
+                </div>
+
+                <span>♫</span>
+            </div>
+
+
+            <div class="song-card">
+                <img src="https://placehold.co/150x150/421c52/ffffff?text=Song+2"
+                     alt="Song Two">
+
+                <div>
+                    <h3>Song Two</h3>
+                    <p>Melody · Malayalam</p>
+                </div>
+
+                <span>♫</span>
+            </div>
+
+
+            <div class="song-card">
+                <img src="https://placehold.co/150x150/211b45/ffffff?text=Song+3"
+                     alt="Song Three">
+
+                <div>
+                    <h3>Song Three</h3>
+                    <p>Romantic · Hindi</p>
+                </div>
+
+                <span>♫</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Cine<span>Tune.</span></h2>
+
+        <p>
+            Discover. Feel. Repeat.
+        </p>
+
+        <p class="copyright">
+            © 2026 CineTune. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
